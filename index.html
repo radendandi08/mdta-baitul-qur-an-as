@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>DTA Baitul Qur'an As-Syifaa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>DTA BAITUL QUR'AN AS-SYIFAA</h1>
+    <p>Membentuk Generasi Qur'an dan Berakhlak Mulia</p>
+</header>
+
+<nav>
+    <a href="profil.html">Profil</a>
+    <a href="program.html">Program</a>
+    <a href="pendafaran.html">Pendaftaran</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="admin.html">admin only</a>
+
+</nav>
+
+<div class="hero fade-in">
+    <h2>Selamat Datang</h2>
+    <p>Lembaga Diniyah Takmiliyah Awaliyah berbasis Al-Qur'an dan Sunnah</p>
+</div>
+
+<section class="fade-in">
+    <h2>Keunggulan Kami</h2>
+    <div class="grid">
+        <div class="card">Tahsin & Tahfidz Al-Qur'an</div>
+        <div class="card">Akhlak dan Adab Islami</div>
+        <div class="card">Lingkungan Religius</div>
+    </div>
+</section>
+
+<footer>
+    © 2026 instagram: mdta_baitul_quran_asyifa
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add("fade-in");
+        }
+    });
+});
+document.querySelectorAll("section,.card").forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
